@@ -25,9 +25,44 @@ section {
     border-radius: 20px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
+        nav {
+    background-color: #2536eb;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+        html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 15px;
+    }
+}
 </style>
 </head>
 <body>
+    <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    </nav>
     <h1>Hamza Haleem</h1>
 
     <h2>Aspiring Web Developer</h2>
@@ -44,7 +79,7 @@ section {
         My goal is to become a professional software developer.
     </p>
 </section>
-    <section>
+    <section id="skills">
     <h2>My Skills</h2>
     <ul>
         <li>HTML</li>
@@ -54,7 +89,7 @@ section {
         <li>DevOps Basics</li>
     </ul>
     </section>
-    <section>
+    <section id="projects">
     <h2>My Projects</h2>
 
     <h3>My First Portfolio</h3>
@@ -63,7 +98,7 @@ section {
     <h3>My First DevOps Project</h3>
     <p>A project using GitHub Actions and CI/CD.</p>
 </section>
-    <section>
+    <section id="contact">
     <h2>Contact Me</h2>
     <p>Email: hamxa0061@gmail.com</p>
     <p>GitHub: Hamxa0061</p>
